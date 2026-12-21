@@ -1,0 +1,9 @@
+{
+  "name": "local-crm-starter",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Single-operator fictional CRM prototype with local SQLite storage",
+  "engines": { "node": ">=24.0.0 <25" },
+  "scripts": { "start": "node server.mjs", "test": "node --test test/*.test.mjs", "backup": "node scripts/backup.mjs", "restore": "node scripts/restore.mjs" }
+}
