@@ -38,6 +38,8 @@ The exact implemented API contract is executable in server/store tests. Contact 
 
 Never promote these numeric IDs to cross-system identity. Use a unique `(source_system, source_account, source_record_id)` mapping when importing an existing CRM. The demo's blank-email rows are not replay-safe; adding source identity is a prerequisite for reliable real migration.
 
+Before adapting the code, fill out [the private project worksheet](PROJECT_WORKSHEET.md). Use [implementation patterns](IMPLEMENTATION_PATTERNS.md) for timing precision, atomic outcome/task saves, shared UI/agent actions, approval separation, delivery recovery, honest metrics and retention. These patterns are production design guidance, not hidden demo capabilities.
+
 ## Proposed implementation sequence
 
 **Slice A — validate daily work.** Run the fictional demo; establish stage definitions, relationship overlap, owner and next-action rules. Acceptance: a new introduction becomes a dated follow-up, a recorded outcome updates the plan, and a later revisit reconstructs the history. No integrations.

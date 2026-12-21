@@ -2,7 +2,7 @@
 
 You are helping the owner build their own small internal CRM. This repository is a reusable reference package, not their live CRM and not a copy of DeMok or Zendra production.
 
-Read `docs/AI_BUILD_BRIEF.md`, `docs/LESSONS_AND_TESTS.md` and `docs/VERIFICATION.md` before proposing implementation. Use `docs/PLAYBOOK.md` for business/data design, `docs/PRODUCTION.md` for the production path and `docs/OPERATIONS.md` for running this demo. Inspect code and tests before claiming a feature exists.
+Read `docs/AI_BUILD_BRIEF.md`, `docs/LESSONS_AND_TESTS.md` and `docs/VERIFICATION.md` before proposing implementation. Use `docs/IMPLEMENTATION_PATTERNS.md` for concrete action/agent/history contracts and `docs/PROJECT_WORKSHEET.md` to record the owner's actual decisions privately. Use `docs/PLAYBOOK.md` for business/data design, `docs/PRODUCTION.md` for the production path and `docs/OPERATIONS.md` for running this demo. Inspect code and tests before claiming a feature exists.
 
 - Start by discovering the owner's current tools and approved stack. Do not assume this prototype's Node/SQLite/static UI stack is their production choice.
 - Keep research, reversible local implementation and verification moving. Batch unresolved business questions; do not ask the owner to review code or perform routine testing you can do.

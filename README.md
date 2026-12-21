@@ -44,7 +44,7 @@ There is no email sending, inbox sync, AI provider, background reminder, investo
 
 1. [AI build brief](docs/AI_BUILD_BRIEF.md) and [lessons/test cases](docs/LESSONS_AND_TESTS.md): agent entrypoint, scope, invariants and acceptance.
 2. [Playbook](docs/PLAYBOOK.md): scope, data model, build order, migration and daily use.
-3. [Production path](docs/PRODUCTION.md): team access, hosting, integrations, AI and release acceptance.
+3. [Implementation patterns](docs/IMPLEMENTATION_PATTERNS.md) and [private worksheet template](docs/PROJECT_WORKSHEET.md): concrete action contracts and decisions for the receiving AI. [Production path](docs/PRODUCTION.md): team access, hosting, integrations, AI and release acceptance.
 4. [Coding assistant prompts](docs/PROMPTS.md): discovery, implementation, review and handoff.
 5. [Demo operations](docs/OPERATIONS.md): import format, backup, restore and troubleshooting.
 6. [Verification](docs/VERIFICATION.md): what was actually checked and remaining limits.

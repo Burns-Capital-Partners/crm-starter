@@ -21,6 +21,8 @@ These are sanitized design lessons grounded in inspected CRM plans, workflow gui
 | External actions can finish after timeouts | Unknown delivery outcome is reconciled before any resend | Provider accepts then times out: record unknown, inspect provider receipt, do not blindly retry |
 | Browser latency exposes hidden data loss | Pending edits and submission targets remain stable | Switch contacts with an unsaved note; submit twice; change import file while preview is pending; verify no silent discard or wrong-file apply |
 
+For explicit queue precedence, migration conflict decisions, a role matrix and one cross-cutting fictional fixture, use [worked acceptance cases](WORKED_ACCEPTANCE.md). For atomic saves, temporal precision, conversational approval and delivery recovery contracts, use [implementation patterns](IMPLEMENTATION_PATTERNS.md).
+
 ## Transfer the principles, not private defaults
 
 The private builds have business-specific enrollment rules, stage names, schedules, provider choices, scopes and source systems. Do not copy those values as the new owner's defaults. In particular, this starter begins marketing preference at **unknown**, does not enroll anyone, and has no AI provider or delivery integration.

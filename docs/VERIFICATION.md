@@ -43,3 +43,7 @@ An independent reviewer inspected request boundaries, database operations, impor
 The delayed-response import-file-switch race was reviewed in code, not exercised with injected browser network delays. Simultaneous-tab version conflict is covered through API/store tests rather than a two-tab browser run. Browser checks used Windows Chrome; macOS/Linux and other browsers were not exercised. This is not a production security audit.
 
 No real customer data, mailbox, provider, AI model, external delivery, team authorization, hosted deployment or production migration was tested or connected. The demo does not implement those capabilities. Read `AI_BUILD_BRIEF.md` and `PRODUCTION.md` before adapting it for real use.
+
+## Second usefulness pass
+
+Added implementation patterns, a private decision worksheet and worked acceptance cases after further source review and an independent receiving-AI usefulness review. These are design guidance, not new runtime capabilities. Runtime code is unchanged from `a848d849cba6757aa545b4bd9414f44568479e01`, so its 16-test and browser results remain the applicable runtime evidence. Documentation links, proposed-versus-implemented claims and the publication file list were checked for this revision; the runtime suite was not needlessly repeated for documentation-only additions.
